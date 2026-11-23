@@ -171,3 +171,4 @@ SleepSkip strictly avoids:
 
 [MIT License](LICENSE) © 2026 LaiYongqiang
 <!-- conflict-pr-marker -->
+<!-- conflict-base-marker -->
